@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+*{
+  padding:0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --instagram-gray-950:#121212;
+  --instagram-gray-900:#25292E;
+  --instagram-gray-800:#363636;
+  --instagram-gray-500:#737373;
+}
+
+body{
+  background-color: black;
+  color: white;
+}
+
+/* color classes */
+
+.text-instagram-gray-950{
+  color: var(--instagram-gray-950);
+}
+.text-instagram-gray-900{
+  color: var(--instagram-gray-900);
+}
+.text-instagram-gray-800{
+  color: var(--instagram-gray-800);
+}
+.text-instagram-gray-500{
+  color: var(--instagram-gray-500);
+}
+
+.bg-instagram-gray-950{
+  background: var(--instagram-gray-950);
+}
+.bg-instagram-gray-900{
+  background: var(--instagram-gray-900);
+}
+.bg-instagram-gray-800{
+  background: var(--instagram-gray-800);
+}
+.bg-instagram-gray-500{
+  background: var(--instagram-gray-500);
+}
